@@ -1,0 +1,16 @@
+BadryTube
+Copyright (c) 2026 Osama Hassan Badry (أسامه حسن بدري). All rights reserved.
+
+This repository contains only compiled release files and update manifests
+for BadryTube. The source code is private and is not published here.
+
+No license is granted to copy, modify, decompile, reverse engineer,
+redistribute, sublicense or sell the software or any part of it, or to use
+the name "BadryTube", its logo or its design, without the written
+permission of the owner. The software is provided "as is", without warranty
+of any kind.
+
+Third-party components: FFmpeg (ffmpeg.exe, GPL v3 build from gyan.dev,
+https://www.gyan.dev/ffmpeg/builds/) and yt-dlp (Unlicense) are distributed
+or downloaded unmodified and remain under their own licenses. The notice
+above does not apply to them.
